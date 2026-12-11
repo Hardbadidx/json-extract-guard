@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JSON Extract Guard</title>
+<meta name="description" content="Turn invoices and support e-mails into schema-validated JSON with rules and a validate-and-repair loop. Dev and held-out results, runs in your browser.">
+<style>
+  :root { color-scheme: light; --page:#f8f9fa; --surface:#fff; --ink:#18191b; --ink-2:#5d6066; --grid:#e6e7e9; --border:rgba(11,11,11,.12);
+    --accent:#1f6feb; --soft:#edf4fe; --good:#0a6b2a; --good-bg:#e7f6ec; --bad:#a8231f; --bad-bg:#fdecea; --warn:#8a5a00; --warn-bg:#fff4dc;
+    --mono: ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--page); color:var(--ink); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  .wrap { max-width:1120px; margin:0 auto; padding:28px 16px 48px; }
+  h1 { font-size:30px; line-height:1.15; margin:0 0 6px; letter-spacing:-.01em; }
+  .lead { margin:0; color:var(--ink-2); max-width:780px; }
+  .links { margin-top:12px; display:flex; gap:8px; flex-wrap:wrap; }
+  .links a { color:var(--accent); text-decoration:none; border:1px solid var(--border); background:var(--surface); padding:5px 12px; border-radius:999px; font-size:14px; }
+  .kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:18px; }
+  .kpi { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px 16px; min-width:0; }
+  .kpi .label { color:var(--ink-2); font-size:13px; }
+  .kpi .v { font-size:24px; font-weight:650; margin-top:2px; }
+  .kpi small { display:block; font-size:12px; color:var(--ink-2); }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:20px; margin-top:18px; min-width:0; }
+  h2 { font-size:18px; margin:0 0 2px; }
+  .sub { color:var(--ink-2); margin:0 0 14px; font-size:14px; }
+  .controls { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .controls label { font-size:13px; color:var(--ink-2); display:flex; gap:6px; align-items:center; }
+  select, textarea { font:inherit; font-size:14px; padding:6px 8px; border-radius:8px; border:1px solid #b9bcc2; background:#fff; color:var(--ink); max-width:100%; }
+  textarea { width:100%; min-height:300px; font-family:var(--mono); font-size:12.5px; line-height:1.45; resize:vertical; }
+  button { font:inherit; font-size:14px; padding:7px 16px; border-radius:8px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; }
+  .two { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; }
+  .badge { display:inline-block; padding:3px 10px; border-radius:999px; font-size:13px; font-weight:600; }
+  .badge.ok { background:var(--good-bg); color:var(--good); } .badge.no { background:var(--warn-bg); color:var(--warn); }
+  pre.json { background:#f6f8fa; border:1px solid var(--grid); border-radius:8px; padding:10px 12px; margin:8px 0 0; font:12.5px/1.5 var(--mono); white-space:pre-wrap; word-break:break-word; }
+  .fields { width:100%; border-collapse:collapse; font-size:13.5px; margin-top:8px; }
+  .fields td:first-child { word-break:normal; overflow-wrap:anywhere; font-size:12.5px; }
+  .fields td, .fields th { text-align:left; padding:5px 6px; border-bottom:1px solid var(--grid); vertical-align:top; word-break:break-word; }
+  .fields th { color:var(--ink-2); font-weight:600; font-size:12.5px; }
+  .fields code { font-family:var(--mono); font-size:12.5px; }
+  .right { color:var(--good); } .wrong { color:var(--bad); font-weight:600; }
+  ul.log { margin:6px 0 0; padding-left:18px; font-size:13.5px; } ul.log li { margin:3px 0; }
+  .muted { color:var(--ink-2); font-size:13px; }
+  table.res { width:100%; border-collapse:collapse; font-size:14px; }
+  table.res th, table.res td { padding:7px 8px; border-bottom:1px solid var(--grid); text-align:right; white-space:nowrap; }
+  table.res th:first-child, table.res td:first-child, table.res td:nth-child(2), table.res th:nth-child(2) { text-align:left; }
+  table.res th { color:var(--ink-2); font-weight:600; font-size:13px; white-space:normal; vertical-align:bottom; }
+  .scroll { overflow-x:auto; }
+  .note { background:var(--soft); border-radius:10px; padding:12px 14px; font-size:14px; margin-top:12px; }
+  footer { margin-top:28px; color:var(--ink-2); font-size:13px; }
+  footer a { color:var(--accent); }
+  @media (max-width:560px) { .controls label { width:100%; } .controls select { flex:1; min-width:0; width:100%; } }
+  @media (max-width:820px) { .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } .two { grid-template-columns:1fr; } h1 { font-size:25px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>JSON Extract Guard</h1>
+  <p class="lead">Turns invoices and customer-support e-mails into JSON that must pass a schema, using rules plus a validate-and-repair loop. Anything it cannot fix is marked <b>needs review</b> instead of being passed on. Everything runs in your browser; nothing is uploaded.</p>
+  <div class="links"><a href="https://github.com/Hardbadidx/json-extract-guard">GitHub repository</a><a href="#results">Dev vs held-out results</a><a href="#try">Try it</a></div>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="card" id="try">
+    <h2>Try it</h2>
+    <p class="sub">Pick a sample or paste your own invoice or support e-mail, then run. For samples, each field is checked against the correct answer.</p>
+    <div class="controls">
+      <label>Sample <select id="sample"></select></label>
+      <label>Type <select id="kind"><option value="">detect automatically</option><option value="invoice">invoice</option><option value="support_email">support e-mail</option></select></label>
+      <button id="run">Extract JSON</button>
+    </div>
+    <div class="two">
+      <div><textarea id="text" spellcheck="false" aria-label="Document text"></textarea></div>
+      <div id="out"></div>
+    </div>
+  </div>
+
+  <div class="card" id="results">
+    <h2>How accurate is it?</h2>
+    <p class="sub">Rules were written against the dev set (300 documents), then frozen. The held-out set (240 documents, new layouts and wording) was written afterwards and run once. "First pass" is extraction without the repair loop.</p>
+    <div class="scroll"><table class="res" id="restable"></table></div>
+    <div class="note" id="loopnote"></div>
+    <h2 style="margin-top:20px">Held-out results by layout</h2>
+    <p class="sub">Share of documents where every field is correct, and how many were schema-valid but wrong ("silent errors").</p>
+    <div class="scroll"><table class="res" id="tpltable"></table></div>
+  </div>
+
+  <footer>Built by Kshitij Gund with Claude (Anthropic's AI assistant) as a coding partner. Every number on this page comes from the recorded runs in the repository. · <a href="https://www.linkedin.com/in/kshitijgund22">LinkedIn</a> · <a href="https://github.com/Hardbadidx/json-extract-guard">Code</a></footer>
+</div>
+<script src="docs/extractguard.js"></script>
+<script src="docs/site_data.js"></script>
+<script>
+(function () {
+  const D = window.SITE_DATA, EG = window.ExtractGuard;
+  const pct = (x) => (100 * x).toFixed(1) + "%";
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const H = D.holdout.all, V = D.dev.all;
+
+  const kpis = [
+    ["Field accuracy, held-out", pct(H.final.field_accuracy), "dev: " + pct(V.final.field_accuracy) + " (rules written for dev)"],
+    ["Schema-valid, held-out", pct(H.final.schema_pass_rate), "first pass without repairs: " + pct(H.first_pass.schema_pass_rate)],
+    ["Valid but wrong, held-out", H.final.silent_errors + " of " + Math.round(H.final.schema_pass_rate * H.final.documents), "schema-valid documents with a wrong field"],
+    ["Sent to review, held-out", H.final.needs_review + " of " + H.final.documents, "errors left after up to 3 repair rounds"],
+  ];
+  document.getElementById("kpis").innerHTML = kpis.map((k) => '<div class="kpi"><div class="label">' + k[0] + '</div><div class="v">' + k[1] + "</div><small>" + esc(k[2]) + "</small></div>").join("");
+
+  const sel = document.getElementById("sample");
+  sel.innerHTML = D.samples.map((s, i) => '<option value="' + i + '">' + esc(s.label) + "</option>").join("") + '<option value="-1">Your own text</option>';
+  const ta = document.getElementById("text"), out = document.getElementById("out"), kindSel = document.getElementById("kind");
+  function load() { const i = +sel.value; if (i >= 0) { ta.value = D.samples[i].text; kindSel.value = ""; } else { ta.value = ""; ta.focus(); } run(); }
+  function same(a, b) { return typeof a === "number" && typeof b === "number" ? Math.abs(a - b) <= 0.005 : a === b; }
+  function show(v) { return v === null || v === undefined ? '<span class="muted">null</span>' : "<code>" + esc(typeof v === "string" ? v : JSON.stringify(v)) + "</code>"; }
+  function run() {
+    const text = ta.value;
+    if (!text.trim()) { out.innerHTML = '<p class="muted">Paste a document and press Extract JSON.</p>'; return; }
+    const r = EG.run(text, kindSel.value || undefined);
+    const i = +sel.value, s = i >= 0 && D.samples[i].text === text ? D.samples[i] : null;
+    let h = '<div><span class="badge ' + (r.status === "valid" ? "ok" : "no") + '">' + (r.status === "valid" ? "Schema-valid" : "Needs review") + '</span> <span class="muted">type: ' + r.kind + " · repair rounds: " + r.rounds + " · first pass " + (r.first_pass.valid ? "valid" : "invalid") + "</span></div>";
+    h += '<table class="fields"><tr><th>Field</th><th>Extracted</th>' + (s ? "<th>Correct answer</th>" : "") + "</tr>";
+    for (const k of Object.keys(EG.SCHEMAS[r.kind].properties)) {
+      const v = r.data[k];
+      let cls = "";
+      if (s) cls = same(v, s.gold[k]) ? "right" : "wrong";
+      h += "<tr><td>" + k + '</td><td class="' + cls + '">' + show(v) + (cls === "wrong" ? " ✗" : cls === "right" ? " ✓" : "") + "</td>" + (s ? "<td>" + show(s.gold[k]) + "</td>" : "") + "</tr>";
+    }
+    h += "</table>";
+    if (r.repairs.length) h += '<h3 style="font-size:14px;margin:14px 0 0">Repairs</h3><ul class="log">' + r.repairs.map((x) => "<li><b>" + x.field + "</b>: " + esc(x.why) + " (" + show(x.from) + " → " + show(x.to) + ")</li>").join("") + "</ul>";
+    if (r.errors.length) h += '<h3 style="font-size:14px;margin:14px 0 0">Still failing</h3><ul class="log">' + r.errors.map((e) => "<li><b>" + e.field + "</b>: " + esc(e.message) + "</li>").join("") + "</ul>";
+    h += '<pre class="json">' + esc(JSON.stringify(r.data, null, 2)) + "</pre>";
+    out.innerHTML = h;
+  }
+  sel.addEventListener("change", load);
+  document.getElementById("run").addEventListener("click", run);
+  load();
+
+  const names = { invoice: "Invoices", support_email: "Support e-mails", all: "All documents" };
+  let t = "<tr><th>Documents</th><th>Stage</th><th>Dev schema-valid</th><th>Dev field acc.</th><th>Held-out schema-valid</th><th>Held-out field acc.</th><th>Held-out all fields right</th><th>Held-out valid but wrong</th></tr>";
+  for (const k of ["invoice", "support_email", "all"]) for (const st of ["first_pass", "final"]) {
+    const d = D.dev[k][st], o = D.holdout[k][st];
+    t += "<tr><td>" + (st === "first_pass" ? names[k] : "") + "</td><td>" + (st === "first_pass" ? "first pass" : "with repair loop") + "</td><td>" + pct(d.schema_pass_rate) + "</td><td>" + pct(d.field_accuracy) + "</td><td>" + pct(o.schema_pass_rate) + "</td><td>" + pct(o.field_accuracy) + "</td><td>" + pct(o.doc_exact_rate) + "</td><td>" + o.silent_errors + "</td></tr>";
+  }
+  document.getElementById("restable").innerHTML = t;
+  const L = D.loop.holdout;
+  document.getElementById("loopnote").innerHTML = "<b>What the repair loop did on held-out:</b> it turned " + (L.invalid_then_valid_and_fully_correct + L.invalid_then_valid_but_wrong) + " invalid documents into schema-valid ones; " + L.invalid_then_valid_and_fully_correct + " of them were fully correct and " + L.invalid_then_valid_but_wrong + " still had a wrong field. It never broke a document that was already correct (" + L.correct_first_pass_broken_by_repair + " cases). Schema-valid is not the same as correct.";
+  const tn = { inv_bill_sg: "Invoice: Singapore 'Bill No.'", inv_india: "Invoice: Indian GST", inv_uk: "Invoice: UK 'Invoice Ref'", inv_us_statement: "Invoice: US statement", inv_forwarded: "Invoice: forwarded e-mail",
+    em_reply_thread: "E-mail: reply thread", em_casual: "E-mail: casual, bare order number", em_signature: "E-mail: formal signature", em_ticket: "E-mail: ticket export", em_whatsapp: "E-mail: chat transcript" };
+  let u = "<tr><th>Layout</th><th></th><th>Docs</th><th>Schema-valid</th><th>Field acc.</th><th>All fields right</th><th>Valid but wrong</th></tr>";
+  for (const [k, v] of Object.entries(D.holdout.per_template)) u += "<tr><td>" + esc(tn[k] || k) + "</td><td></td><td>" + v.final.documents + "</td><td>" + pct(v.final.schema_pass_rate) + "</td><td>" + pct(v.final.field_accuracy) + "</td><td>" + pct(v.final.doc_exact_rate) + "</td><td>" + v.final.silent_errors + "</td></tr>";
+  document.getElementById("tpltable").innerHTML = u;
+})();
+</script>
+</body>
+</html>
