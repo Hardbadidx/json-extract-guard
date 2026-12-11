@@ -1,0 +1,349 @@
+{
+  "dev": {
+    "repairs_by_reason": {
+      "order_id: normalised the order number to ORD-123456": 31,
+      "due_date: due date given as payment terms; computed from the invoice date": 30,
+      "customer_email: no sender address in the header; used the first address in the text": 30,
+      "tax: tax missing; derived as total - subtotal": 17,
+      "subtotal: subtotal missing; derived as total - tax": 10,
+      "invoice_number: normalised the invoice number (upper case, stray characters removed)": 9,
+      "total: total missing; derived as subtotal + tax": 3,
+      "customer_email: cleaned the e-mail address (case, brackets, 'at'/'dot')": 3
+    },
+    "by_template": {
+      "inv_classic": {},
+      "inv_us": {},
+      "inv_eu": {},
+      "inv_prose": {},
+      "inv_partial": {},
+      "em_header": {},
+      "em_plain_from": {},
+      "em_hash_order": {},
+      "em_contact_form": {},
+      "em_inline": {}
+    },
+    "examples": [],
+    "loop": {
+      "invalid_then_valid_and_fully_correct": 130,
+      "invalid_then_valid_but_wrong": 0,
+      "correct_first_pass_broken_by_repair": 0
+    }
+  },
+  "holdout": {
+    "repairs_by_reason": {
+      "invoice_number: invoice number not found under an 'Invoice' label; used a 'Bill/Ref No.' label": 48,
+      "subtotal: subtotal missing; derived as total - tax": 48,
+      "customer_name: no name anywhere; guessed it from the e-mail address (first.last)": 37,
+      "due_date: due date given as payment terms; computed from the invoice date": 24,
+      "bill_to_email: no 'Bill to' e-mail; used the first non-service address": 24,
+      "currency: currency not recognised next to the total; used the first known currency in the document": 24,
+      "customer_email: no sender address in the header; used the first address in the text": 24,
+      "order_id: normalised the order number to ORD-123456": 20
+    },
+    "by_template": {
+      "inv_bill_sg": {},
+      "inv_india": {
+        "subtotal": 24,
+        "tax": 24,
+        "total": 9
+      },
+      "inv_uk": {},
+      "inv_us_statement": {},
+      "inv_forwarded": {
+        "vendor_name": 24,
+        "bill_to_email": 24,
+        "invoice_date": 24,
+        "subtotal": 24,
+        "tax": 24,
+        "total": 24
+      },
+      "em_reply_thread": {
+        "category": 6,
+        "requested_action": 10,
+        "urgency": 3
+      },
+      "em_casual": {
+        "urgency": 8,
+        "order_id": 17,
+        "requested_action": 3,
+        "customer_name": 10,
+        "category": 4
+      },
+      "em_signature": {
+        "category": 6,
+        "customer_name": 14,
+        "requested_action": 9,
+        "urgency": 3
+      },
+      "em_ticket": {
+        "customer_name": 16,
+        "order_id": 20,
+        "category": 7,
+        "requested_action": 8,
+        "urgency": 6
+      },
+      "em_whatsapp": {
+        "customer_name": 24,
+        "customer_email": 24,
+        "category": 7,
+        "requested_action": 8,
+        "urgency": 7
+      }
+    },
+    "examples": [
+      {
+        "id": "holdout-inv-001",
+        "template": "inv_india",
+        "field": "subtotal",
+        "predicted": 136536.1,
+        "gold": 115712.8,
+        "status": "valid"
+      },
+      {
+        "id": "holdout-inv-001",
+        "template": "inv_india",
+        "field": "tax",
+        "predicted": 5.0,
+        "gold": 20828.3,
+        "status": "valid"
+      },
+      {
+        "id": "holdout-inv-004",
+        "template": "inv_forwarded",
+        "field": "vendor_name",
+        "predicted": "Noah Fischer",
+        "gold": "Sunrise Electricals Pte Ltd",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-inv-004",
+        "template": "inv_forwarded",
+        "field": "bill_to_email",
+        "predicted": "ap@firm.co.uk",
+        "gold": "noah.fischer@firm.co.uk",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-inv-004",
+        "template": "inv_forwarded",
+        "field": "invoice_date",
+        "predicted": null,
+        "gold": "2026-02-09",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-inv-004",
+        "template": "inv_forwarded",
+        "field": "subtotal",
+        "predicted": null,
+        "gold": 6758.58,
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-inv-004",
+        "template": "inv_forwarded",
+        "field": "tax",
+        "predicted": null,
+        "gold": 405.51,
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-inv-004",
+        "template": "inv_forwarded",
+        "field": "total",
+        "predicted": null,
+        "gold": 7164.09,
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-inv-011",
+        "template": "inv_india",
+        "field": "total",
+        "predicted": 0.52,
+        "gold": 388000.52,
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-001",
+        "template": "em_casual",
+        "field": "urgency",
+        "predicted": "normal",
+        "gold": "low",
+        "status": "valid"
+      },
+      {
+        "id": "holdout-em-002",
+        "template": "em_signature",
+        "field": "category",
+        "predicted": "other",
+        "gold": "billing",
+        "status": "valid"
+      },
+      {
+        "id": "holdout-em-003",
+        "template": "em_ticket",
+        "field": "customer_name",
+        "predicted": "Hui Goh",
+        "gold": "Hui Min Goh",
+        "status": "valid"
+      },
+      {
+        "id": "holdout-em-004",
+        "template": "em_whatsapp",
+        "field": "customer_name",
+        "predicted": null,
+        "gold": "Zainab Yusuf",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-004",
+        "template": "em_whatsapp",
+        "field": "customer_email",
+        "predicted": null,
+        "gold": "zyusuf@rediffmail.com",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-004",
+        "template": "em_whatsapp",
+        "field": "category",
+        "predicted": "other",
+        "gold": "billing",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-005",
+        "template": "em_reply_thread",
+        "field": "category",
+        "predicted": "other",
+        "gold": "billing",
+        "status": "valid"
+      },
+      {
+        "id": "holdout-em-007",
+        "template": "em_signature",
+        "field": "customer_name",
+        "predicted": null,
+        "gold": "Amira Hassan",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-007",
+        "template": "em_signature",
+        "field": "requested_action",
+        "predicted": "none",
+        "gold": "information",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-008",
+        "template": "em_ticket",
+        "field": "order_id",
+        "predicted": null,
+        "gold": "ORD-763962",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-009",
+        "template": "em_whatsapp",
+        "field": "requested_action",
+        "predicted": "none",
+        "gold": "refund",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-009",
+        "template": "em_whatsapp",
+        "field": "urgency",
+        "predicted": "normal",
+        "gold": "high",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-011",
+        "template": "em_casual",
+        "field": "order_id",
+        "predicted": null,
+        "gold": "ORD-991008",
+        "status": "valid"
+      },
+      {
+        "id": "holdout-em-011",
+        "template": "em_casual",
+        "field": "requested_action",
+        "predicted": "none",
+        "gold": "replacement",
+        "status": "valid"
+      },
+      {
+        "id": "holdout-em-016",
+        "template": "em_casual",
+        "field": "customer_name",
+        "predicted": null,
+        "gold": "Noah Fischer",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-018",
+        "template": "em_ticket",
+        "field": "category",
+        "predicted": "other",
+        "gold": "damaged",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-018",
+        "template": "em_ticket",
+        "field": "requested_action",
+        "predicted": "none",
+        "gold": "refund",
+        "status": "needs_review"
+      },
+      {
+        "id": "holdout-em-020",
+        "template": "em_reply_thread",
+        "field": "requested_action",
+        "predicted": "information",
+        "gold": "refund",
+        "status": "valid"
+      },
+      {
+        "id": "holdout-em-028",
+        "template": "em_ticket",
+        "field": "urgency",
+        "predicted": "normal",
+        "gold": "low",
+        "status": "valid"
+      },
+      {
+        "id": "holdout-em-037",
+        "template": "em_signature",
+        "field": "urgency",
+        "predicted": "normal",
+        "gold": "high",
+        "status": "valid"
+      },
+      {
+        "id": "holdout-em-050",
+        "template": "em_reply_thread",
+        "field": "urgency",
+        "predicted": "normal",
+        "gold": "low",
+        "status": "valid"
+      },
+      {
+        "id": "holdout-em-051",
+        "template": "em_casual",
+        "field": "category",
+        "predicted": "other",
+        "gold": "damaged",
+        "status": "needs_review"
+      }
+    ],
+    "loop": {
+      "invalid_then_valid_and_fully_correct": 58,
+      "invalid_then_valid_but_wrong": 50,
+      "correct_first_pass_broken_by_repair": 0
+    }
+  }
+}

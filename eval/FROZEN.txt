@@ -1,0 +1,8 @@
+Frozen: 2026-12-11 06:28 UTC
+Files: extractguard/parse.py, extractguard/schema.py, extractguard/extract.py, extractguard/coerce.py, extractguard/repair.py, extractguard/evaluate.py
+sha256: a4a6d6b388a1144fc682d4ffdaefeb35ada79c31196df68e09e0932183c7c3ff
+
+Frozen after development on the dev set (template pool A, data/pool_a.py). The held-out set
+(data/pool_b.py: new vendors, layouts, wording and formats) was written after this point and
+scored once by eval/run_holdout.py. Any later change to these files changes the hash, and
+tests/test_reproduce.py will fail.

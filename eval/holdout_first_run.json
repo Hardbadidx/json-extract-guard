@@ -1,0 +1,4661 @@
+{
+  "split": "holdout",
+  "frozen_sha256": "a4a6d6b388a1144fc682d4ffdaefeb35ada79c31196df68e09e0932183c7c3ff",
+  "documents": 240,
+  "invoice": {
+    "first_pass": {
+      "documents": 120,
+      "schema_pass_rate": 0.2,
+      "schema_pass_ci95": [
+        0.133333,
+        0.266667
+      ],
+      "field_accuracy": 0.680556,
+      "field_accuracy_ci95": [
+        0.652778,
+        0.708333
+      ],
+      "fields": 1080,
+      "doc_exact_rate": 0.2,
+      "silent_errors": 0,
+      "silent_error_rate_among_valid": 0.0,
+      "needs_review": 96
+    },
+    "final": {
+      "documents": 120,
+      "schema_pass_rate": 0.791667,
+      "schema_pass_ci95": [
+        0.716667,
+        0.858333
+      ],
+      "field_accuracy": 0.813889,
+      "field_accuracy_ci95": [
+        0.789815,
+        0.837963
+      ],
+      "fields": 1080,
+      "doc_exact_rate": 0.6,
+      "silent_errors": 23,
+      "silent_error_rate_among_valid": 0.242105,
+      "needs_review": 25
+    },
+    "per_field": {
+      "vendor_name": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "bill_to_email": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "currency": {
+        "correct": 120,
+        "total": 120,
+        "accuracy": 1.0
+      },
+      "invoice_date": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "due_date": {
+        "correct": 120,
+        "total": 120,
+        "accuracy": 1.0
+      },
+      "subtotal": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      },
+      "tax": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      },
+      "total": {
+        "correct": 87,
+        "total": 120,
+        "accuracy": 0.725
+      },
+      "invoice_number": {
+        "correct": 120,
+        "total": 120,
+        "accuracy": 1.0
+      }
+    },
+    "per_field_first_pass": {
+      "vendor_name": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "bill_to_email": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      },
+      "currency": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "invoice_date": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "due_date": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "subtotal": {
+        "correct": 48,
+        "total": 120,
+        "accuracy": 0.4
+      },
+      "tax": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      },
+      "total": {
+        "correct": 87,
+        "total": 120,
+        "accuracy": 0.725
+      },
+      "invoice_number": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      }
+    }
+  },
+  "support_email": {
+    "first_pass": {
+      "documents": 120,
+      "schema_pass_rate": 0.2,
+      "schema_pass_ci95": [
+        0.133333,
+        0.275
+      ],
+      "field_accuracy": 0.588889,
+      "field_accuracy_ci95": [
+        0.554167,
+        0.623611
+      ],
+      "fields": 720,
+      "doc_exact_rate": 0.091667,
+      "silent_errors": 13,
+      "silent_error_rate_among_valid": 0.541667,
+      "needs_review": 96
+    },
+    "final": {
+      "documents": 120,
+      "schema_pass_rate": 0.508333,
+      "schema_pass_ci95": [
+        0.425,
+        0.6
+      ],
+      "field_accuracy": 0.694444,
+      "field_accuracy_ci95": [
+        0.661111,
+        0.729167
+      ],
+      "fields": 720,
+      "doc_exact_rate": 0.175,
+      "silent_errors": 40,
+      "silent_error_rate_among_valid": 0.655738,
+      "needs_review": 59
+    },
+    "per_field": {
+      "customer_name": {
+        "correct": 56,
+        "total": 120,
+        "accuracy": 0.466667
+      },
+      "customer_email": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "order_id": {
+        "correct": 83,
+        "total": 120,
+        "accuracy": 0.691667
+      },
+      "category": {
+        "correct": 90,
+        "total": 120,
+        "accuracy": 0.75
+      },
+      "requested_action": {
+        "correct": 82,
+        "total": 120,
+        "accuracy": 0.683333
+      },
+      "urgency": {
+        "correct": 93,
+        "total": 120,
+        "accuracy": 0.775
+      }
+    },
+    "per_field_first_pass": {
+      "customer_name": {
+        "correct": 24,
+        "total": 120,
+        "accuracy": 0.2
+      },
+      "customer_email": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      },
+      "order_id": {
+        "correct": 63,
+        "total": 120,
+        "accuracy": 0.525
+      },
+      "category": {
+        "correct": 90,
+        "total": 120,
+        "accuracy": 0.75
+      },
+      "requested_action": {
+        "correct": 82,
+        "total": 120,
+        "accuracy": 0.683333
+      },
+      "urgency": {
+        "correct": 93,
+        "total": 120,
+        "accuracy": 0.775
+      }
+    }
+  },
+  "all": {
+    "first_pass": {
+      "documents": 240,
+      "schema_pass_rate": 0.2,
+      "schema_pass_ci95": [
+        0.154167,
+        0.254167
+      ],
+      "field_accuracy": 0.643889,
+      "field_accuracy_ci95": [
+        0.621111,
+        0.665556
+      ],
+      "fields": 1800,
+      "doc_exact_rate": 0.145833,
+      "silent_errors": 13,
+      "silent_error_rate_among_valid": 0.270833,
+      "needs_review": 192
+    },
+    "final": {
+      "documents": 240,
+      "schema_pass_rate": 0.65,
+      "schema_pass_ci95": [
+        0.591667,
+        0.708333
+      ],
+      "field_accuracy": 0.766111,
+      "field_accuracy_ci95": [
+        0.745556,
+        0.786111
+      ],
+      "fields": 1800,
+      "doc_exact_rate": 0.3875,
+      "silent_errors": 63,
+      "silent_error_rate_among_valid": 0.403846,
+      "needs_review": 84
+    },
+    "per_field": {
+      "vendor_name": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "bill_to_email": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "currency": {
+        "correct": 120,
+        "total": 120,
+        "accuracy": 1.0
+      },
+      "invoice_date": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "due_date": {
+        "correct": 120,
+        "total": 120,
+        "accuracy": 1.0
+      },
+      "subtotal": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      },
+      "tax": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      },
+      "total": {
+        "correct": 87,
+        "total": 120,
+        "accuracy": 0.725
+      },
+      "invoice_number": {
+        "correct": 120,
+        "total": 120,
+        "accuracy": 1.0
+      },
+      "customer_name": {
+        "correct": 56,
+        "total": 120,
+        "accuracy": 0.466667
+      },
+      "customer_email": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "order_id": {
+        "correct": 83,
+        "total": 120,
+        "accuracy": 0.691667
+      },
+      "category": {
+        "correct": 90,
+        "total": 120,
+        "accuracy": 0.75
+      },
+      "requested_action": {
+        "correct": 82,
+        "total": 120,
+        "accuracy": 0.683333
+      },
+      "urgency": {
+        "correct": 93,
+        "total": 120,
+        "accuracy": 0.775
+      }
+    },
+    "per_field_first_pass": {
+      "vendor_name": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "bill_to_email": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      },
+      "currency": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "invoice_date": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "due_date": {
+        "correct": 96,
+        "total": 120,
+        "accuracy": 0.8
+      },
+      "subtotal": {
+        "correct": 48,
+        "total": 120,
+        "accuracy": 0.4
+      },
+      "tax": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      },
+      "total": {
+        "correct": 87,
+        "total": 120,
+        "accuracy": 0.725
+      },
+      "invoice_number": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      },
+      "customer_name": {
+        "correct": 24,
+        "total": 120,
+        "accuracy": 0.2
+      },
+      "customer_email": {
+        "correct": 72,
+        "total": 120,
+        "accuracy": 0.6
+      },
+      "order_id": {
+        "correct": 63,
+        "total": 120,
+        "accuracy": 0.525
+      },
+      "category": {
+        "correct": 90,
+        "total": 120,
+        "accuracy": 0.75
+      },
+      "requested_action": {
+        "correct": 82,
+        "total": 120,
+        "accuracy": 0.683333
+      },
+      "urgency": {
+        "correct": 93,
+        "total": 120,
+        "accuracy": 0.775
+      }
+    }
+  },
+  "per_template": {
+    "em_casual": {
+      "first_pass": {
+        "documents": 24,
+        "schema_pass_rate": 0.0,
+        "schema_pass_ci95": [
+          0.0,
+          0.0
+        ],
+        "field_accuracy": 0.611111,
+        "field_accuracy_ci95": [
+          0.527778,
+          0.694444
+        ],
+        "fields": 144,
+        "doc_exact_rate": 0.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 24
+      },
+      "final": {
+        "documents": 24,
+        "schema_pass_rate": 0.708333,
+        "schema_pass_ci95": [
+          0.5,
+          0.875
+        ],
+        "field_accuracy": 0.708333,
+        "field_accuracy_ci95": [
+          0.631944,
+          0.777778
+        ],
+        "fields": 144,
+        "doc_exact_rate": 0.083333,
+        "silent_errors": 15,
+        "silent_error_rate_among_valid": 0.882353,
+        "needs_review": 7
+      }
+    },
+    "em_reply_thread": {
+      "first_pass": {
+        "documents": 24,
+        "schema_pass_rate": 1.0,
+        "schema_pass_ci95": [
+          1.0,
+          1.0
+        ],
+        "field_accuracy": 0.868056,
+        "field_accuracy_ci95": [
+          0.8125,
+          0.916667
+        ],
+        "fields": 144,
+        "doc_exact_rate": 0.458333,
+        "silent_errors": 13,
+        "silent_error_rate_among_valid": 0.541667,
+        "needs_review": 0
+      },
+      "final": {
+        "documents": 24,
+        "schema_pass_rate": 1.0,
+        "schema_pass_ci95": [
+          1.0,
+          1.0
+        ],
+        "field_accuracy": 0.868056,
+        "field_accuracy_ci95": [
+          0.8125,
+          0.916667
+        ],
+        "fields": 144,
+        "doc_exact_rate": 0.458333,
+        "silent_errors": 13,
+        "silent_error_rate_among_valid": 0.541667,
+        "needs_review": 0
+      }
+    },
+    "em_signature": {
+      "first_pass": {
+        "documents": 24,
+        "schema_pass_rate": 0.0,
+        "schema_pass_ci95": [
+          0.0,
+          0.0
+        ],
+        "field_accuracy": 0.708333,
+        "field_accuracy_ci95": [
+          0.631944,
+          0.777778
+        ],
+        "fields": 144,
+        "doc_exact_rate": 0.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 24
+      },
+      "final": {
+        "documents": 24,
+        "schema_pass_rate": 0.458333,
+        "schema_pass_ci95": [
+          0.25,
+          0.666667
+        ],
+        "field_accuracy": 0.777778,
+        "field_accuracy_ci95": [
+          0.708333,
+          0.847222
+        ],
+        "fields": 144,
+        "doc_exact_rate": 0.291667,
+        "silent_errors": 4,
+        "silent_error_rate_among_valid": 0.363636,
+        "needs_review": 13
+      }
+    },
+    "em_ticket": {
+      "first_pass": {
+        "documents": 24,
+        "schema_pass_rate": 0.0,
+        "schema_pass_ci95": [
+          0.0,
+          0.0
+        ],
+        "field_accuracy": 0.381944,
+        "field_accuracy_ci95": [
+          0.298611,
+          0.465278
+        ],
+        "fields": 144,
+        "doc_exact_rate": 0.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 24
+      },
+      "final": {
+        "documents": 24,
+        "schema_pass_rate": 0.375,
+        "schema_pass_ci95": [
+          0.208333,
+          0.583333
+        ],
+        "field_accuracy": 0.604167,
+        "field_accuracy_ci95": [
+          0.527778,
+          0.680556
+        ],
+        "fields": 144,
+        "doc_exact_rate": 0.041667,
+        "silent_errors": 8,
+        "silent_error_rate_among_valid": 0.888889,
+        "needs_review": 15
+      }
+    },
+    "em_whatsapp": {
+      "first_pass": {
+        "documents": 24,
+        "schema_pass_rate": 0.0,
+        "schema_pass_ci95": [
+          0.0,
+          0.0
+        ],
+        "field_accuracy": 0.375,
+        "field_accuracy_ci95": [
+          0.291667,
+          0.458333
+        ],
+        "fields": 144,
+        "doc_exact_rate": 0.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 24
+      },
+      "final": {
+        "documents": 24,
+        "schema_pass_rate": 0.0,
+        "schema_pass_ci95": [
+          0.0,
+          0.0
+        ],
+        "field_accuracy": 0.513889,
+        "field_accuracy_ci95": [
+          0.430556,
+          0.597222
+        ],
+        "fields": 144,
+        "doc_exact_rate": 0.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 24
+      }
+    },
+    "inv_bill_sg": {
+      "first_pass": {
+        "documents": 24,
+        "schema_pass_rate": 0.0,
+        "schema_pass_ci95": [
+          0.0,
+          0.0
+        ],
+        "field_accuracy": 0.888889,
+        "field_accuracy_ci95": [
+          0.847222,
+          0.930556
+        ],
+        "fields": 216,
+        "doc_exact_rate": 0.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 24
+      },
+      "final": {
+        "documents": 24,
+        "schema_pass_rate": 1.0,
+        "schema_pass_ci95": [
+          1.0,
+          1.0
+        ],
+        "field_accuracy": 1.0,
+        "field_accuracy_ci95": [
+          1.0,
+          1.0
+        ],
+        "fields": 216,
+        "doc_exact_rate": 1.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 0
+      }
+    },
+    "inv_forwarded": {
+      "first_pass": {
+        "documents": 24,
+        "schema_pass_rate": 0.0,
+        "schema_pass_ci95": [
+          0.0,
+          0.0
+        ],
+        "field_accuracy": 0.222222,
+        "field_accuracy_ci95": [
+          0.166667,
+          0.277778
+        ],
+        "fields": 216,
+        "doc_exact_rate": 0.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 24
+      },
+      "final": {
+        "documents": 24,
+        "schema_pass_rate": 0.0,
+        "schema_pass_ci95": [
+          0.0,
+          0.0
+        ],
+        "field_accuracy": 0.333333,
+        "field_accuracy_ci95": [
+          0.268519,
+          0.393519
+        ],
+        "fields": 216,
+        "doc_exact_rate": 0.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 24
+      }
+    },
+    "inv_india": {
+      "first_pass": {
+        "documents": 24,
+        "schema_pass_rate": 0.0,
+        "schema_pass_ci95": [
+          0.0,
+          0.0
+        ],
+        "field_accuracy": 0.736111,
+        "field_accuracy_ci95": [
+          0.675926,
+          0.791667
+        ],
+        "fields": 216,
+        "doc_exact_rate": 0.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 24
+      },
+      "final": {
+        "documents": 24,
+        "schema_pass_rate": 0.958333,
+        "schema_pass_ci95": [
+          0.875,
+          1.0
+        ],
+        "field_accuracy": 0.736111,
+        "field_accuracy_ci95": [
+          0.675926,
+          0.791667
+        ],
+        "fields": 216,
+        "doc_exact_rate": 0.0,
+        "silent_errors": 23,
+        "silent_error_rate_among_valid": 1.0,
+        "needs_review": 1
+      }
+    },
+    "inv_uk": {
+      "first_pass": {
+        "documents": 24,
+        "schema_pass_rate": 0.0,
+        "schema_pass_ci95": [
+          0.0,
+          0.0
+        ],
+        "field_accuracy": 0.555556,
+        "field_accuracy_ci95": [
+          0.486111,
+          0.62037
+        ],
+        "fields": 216,
+        "doc_exact_rate": 0.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 24
+      },
+      "final": {
+        "documents": 24,
+        "schema_pass_rate": 1.0,
+        "schema_pass_ci95": [
+          1.0,
+          1.0
+        ],
+        "field_accuracy": 1.0,
+        "field_accuracy_ci95": [
+          1.0,
+          1.0
+        ],
+        "fields": 216,
+        "doc_exact_rate": 1.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 0
+      }
+    },
+    "inv_us_statement": {
+      "first_pass": {
+        "documents": 24,
+        "schema_pass_rate": 1.0,
+        "schema_pass_ci95": [
+          1.0,
+          1.0
+        ],
+        "field_accuracy": 1.0,
+        "field_accuracy_ci95": [
+          1.0,
+          1.0
+        ],
+        "fields": 216,
+        "doc_exact_rate": 1.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 0
+      },
+      "final": {
+        "documents": 24,
+        "schema_pass_rate": 1.0,
+        "schema_pass_ci95": [
+          1.0,
+          1.0
+        ],
+        "field_accuracy": 1.0,
+        "field_accuracy_ci95": [
+          1.0,
+          1.0
+        ],
+        "fields": 216,
+        "doc_exact_rate": 1.0,
+        "silent_errors": 0,
+        "silent_error_rate_among_valid": 0.0,
+        "needs_review": 0
+      }
+    }
+  },
+  "repairs_total": 249,
+  "misses": [
+    {
+      "id": "holdout-inv-001",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 136536.1,
+          "gold": 115712.8
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 20828.3
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-004",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Noah Fischer",
+          "gold": "Sunrise Electricals Pte Ltd"
+        },
+        "bill_to_email": {
+          "predicted": "ap@firm.co.uk",
+          "gold": "noah.fischer@firm.co.uk"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-02-09"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 6758.58
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 405.51
+        },
+        "total": {
+          "predicted": null,
+          "gold": 7164.09
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-006",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 43493.58,
+          "gold": 36863.2
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 6635.38
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-009",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Sanjay Patel",
+          "gold": "Oakridge Legal LLP"
+        },
+        "bill_to_email": {
+          "predicted": "ap@firm.co.uk",
+          "gold": "sanjay_patel@firm.co.uk"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-04-28"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 164.6
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 9.88
+        },
+        "total": {
+          "predicted": null,
+          "gold": 174.48
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-011",
+      "template": "inv_india",
+      "status": "needs_review",
+      "wrong": {
+        "subtotal": {
+          "predicted": -4.48,
+          "gold": 328814.0
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 59186.52
+        },
+        "total": {
+          "predicted": 0.52,
+          "gold": 388000.52
+        }
+      },
+      "errors": [
+        {
+          "field": "subtotal",
+          "code": "minimum",
+          "message": "below 0"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-014",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Nurul Huda",
+          "gold": "Oakridge Legal LLP"
+        },
+        "bill_to_email": {
+          "predicted": "ap@firm.co.uk",
+          "gold": "nurul_huda@firm.co.uk"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-05-21"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 4055.36
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 243.32
+        },
+        "total": {
+          "predicted": null,
+          "gold": 4298.68
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-016",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 423139.7,
+          "gold": 358597.2
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 64547.5
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-019",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Hui Min Goh",
+          "gold": "Thames Valley Plumbing Ltd"
+        },
+        "bill_to_email": {
+          "predicted": "ap@rediffmail.com",
+          "gold": "hui_goh@rediffmail.com"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-03-17"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 575.3
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 34.52
+        },
+        "total": {
+          "predicted": null,
+          "gold": 609.82
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-021",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 37785.68,
+          "gold": 32026.0
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 5764.68
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-024",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "James Okafor",
+          "gold": "Thames Valley Plumbing Ltd"
+        },
+        "bill_to_email": {
+          "predicted": "ap@hotmail.com",
+          "gold": "james.okafor@hotmail.com"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-04-18"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 60.71
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 3.64
+        },
+        "total": {
+          "predicted": null,
+          "gold": 64.35
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-026",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 59323.98,
+          "gold": 50278.8
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 9050.18
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-029",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Sanjay Patel",
+          "gold": "Granite Peak Outfitters"
+        },
+        "bill_to_email": {
+          "predicted": "ap@firm.co.uk",
+          "gold": "sanjay_patel@firm.co.uk"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-09-16"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 675.09
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 40.51
+        },
+        "total": {
+          "predicted": null,
+          "gold": 715.6
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-031",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 23383.07,
+          "gold": 19820.4
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 3567.67
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-034",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Noah Fischer",
+          "gold": "Granite Peak Outfitters"
+        },
+        "bill_to_email": {
+          "predicted": "ap@rediffmail.com",
+          "gold": "noah.fischer@rediffmail.com"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-07-10"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 639.16
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 38.35
+        },
+        "total": {
+          "predicted": null,
+          "gold": 677.51
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-036",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 428289.22,
+          "gold": 362961.2
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 65333.02
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-039",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Sanjay Patel",
+          "gold": "Penang Pastry House"
+        },
+        "bill_to_email": {
+          "predicted": "ap@hotmail.com",
+          "gold": "sanjay_patel@hotmail.com"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-04-02"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 542.0
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 32.52
+        },
+        "total": {
+          "predicted": null,
+          "gold": 574.52
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-041",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 3109.73,
+          "gold": 2639.6
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 475.13
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-044",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Ananya Iyer",
+          "gold": "Penang Pastry House"
+        },
+        "bill_to_email": {
+          "predicted": "ap@hotmail.com",
+          "gold": "aiyer@hotmail.com"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-02-24"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 509.28
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 30.56
+        },
+        "total": {
+          "predicted": null,
+          "gold": 539.84
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-046",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 48318.36,
+          "gold": 40952.0
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 7371.36
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-049",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Nurul Huda",
+          "gold": "Mumbai Freight Movers"
+        },
+        "bill_to_email": {
+          "predicted": "ap@streamyx.my",
+          "gold": "nurulhuda@streamyx.my"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-02-24"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 21493.51
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 1289.61
+        },
+        "total": {
+          "predicted": null,
+          "gold": 22783.12
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-051",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 84684.54,
+          "gold": 71770.8
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 12918.74
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-054",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Isabella Rossi",
+          "gold": "Lotus Wellness Spa"
+        },
+        "bill_to_email": {
+          "predicted": "ap@rediffmail.com",
+          "gold": "isabella45@rediffmail.com"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-07-14"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 2508.74
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 150.52
+        },
+        "total": {
+          "predicted": null,
+          "gold": 2659.26
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-056",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 906.68,
+          "gold": 382976.0
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 68935.68
+        },
+        "total": {
+          "predicted": 911.68,
+          "gold": 451911.68
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-059",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "James Okafor",
+          "gold": "Thames Valley Plumbing Ltd"
+        },
+        "bill_to_email": {
+          "predicted": "ap@startup.io",
+          "gold": "jokafor@startup.io"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-10-27"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 441.67
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 26.5
+        },
+        "total": {
+          "predicted": null,
+          "gold": 468.17
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-061",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 418.94,
+          "gold": 381715.2
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 68708.74
+        },
+        "total": {
+          "predicted": 423.94,
+          "gold": 450423.94
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-064",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Hui Min Goh",
+          "gold": "Kampung Kraft Enterprise"
+        },
+        "bill_to_email": {
+          "predicted": "ap@startup.io",
+          "gold": "hui38@startup.io"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-08-14"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 2185.7
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 131.14
+        },
+        "total": {
+          "predicted": null,
+          "gold": 2316.84
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-066",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 3864.93,
+          "gold": 3279.6
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 590.33
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-069",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Thomas Becker",
+          "gold": "Penang Pastry House"
+        },
+        "bill_to_email": {
+          "predicted": "ap@streamyx.my",
+          "gold": "thomasbecker@streamyx.my"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-06-26"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 2944.99
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 176.7
+        },
+        "total": {
+          "predicted": null,
+          "gold": 3121.69
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-071",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 138984.37,
+          "gold": 117787.6
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 21201.77
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-074",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Ananya Iyer",
+          "gold": "Lotus Wellness Spa"
+        },
+        "bill_to_email": {
+          "predicted": "ap@firm.co.uk",
+          "gold": "ananya37@firm.co.uk"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-03-15"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 4983.96
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 299.04
+        },
+        "total": {
+          "predicted": null,
+          "gold": 5283.0
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-076",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 365.99,
+          "gold": 100314.4
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 18056.59
+        },
+        "total": {
+          "predicted": 370.99,
+          "gold": 118370.99
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-079",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Zainab Yusuf",
+          "gold": "Penang Pastry House"
+        },
+        "bill_to_email": {
+          "predicted": "ap@streamyx.my",
+          "gold": "zainab_yusuf@streamyx.my"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-11-13"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 1326.16
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 79.57
+        },
+        "total": {
+          "predicted": null,
+          "gold": 1405.73
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-081",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 355.22,
+          "gold": 169796.8
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 30563.42
+        },
+        "total": {
+          "predicted": 360.22,
+          "gold": 200360.22
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-084",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Nurul Huda",
+          "gold": "Delhi Digital Services Pvt Ltd"
+        },
+        "bill_to_email": {
+          "predicted": "ap@firm.co.uk",
+          "gold": "nurul80@firm.co.uk"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-03-29"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 121.3
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 7.28
+        },
+        "total": {
+          "predicted": null,
+          "gold": 128.58
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-086",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 907.65,
+          "gold": 147383.6
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 26529.05
+        },
+        "total": {
+          "predicted": 912.65,
+          "gold": 173912.65
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-089",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Isabella Rossi",
+          "gold": "Thames Valley Plumbing Ltd"
+        },
+        "bill_to_email": {
+          "predicted": "ap@icloud.com",
+          "gold": "isabella.rossi@icloud.com"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-02-03"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 5648.63
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 338.92
+        },
+        "total": {
+          "predicted": null,
+          "gold": 5987.55
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-091",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 141.9,
+          "gold": 295887.2
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 53259.7
+        },
+        "total": {
+          "predicted": 146.9,
+          "gold": 349146.9
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-094",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Zainab Yusuf",
+          "gold": "Copperleaf Analytics Inc"
+        },
+        "bill_to_email": {
+          "predicted": "ap@btinternet.com",
+          "gold": "zainab_yusuf@btinternet.com"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-08-15"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 426.1
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 25.57
+        },
+        "total": {
+          "predicted": null,
+          "gold": 451.67
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-096",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 355345.86,
+          "gold": 301144.8
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 54206.06
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-099",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Isabella Rossi",
+          "gold": "Oakridge Legal LLP"
+        },
+        "bill_to_email": {
+          "predicted": "ap@btinternet.com",
+          "gold": "isabella_rossi@btinternet.com"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-11-18"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 655.33
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 39.32
+        },
+        "total": {
+          "predicted": null,
+          "gold": 694.65
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-101",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 188858.25,
+          "gold": 160053.6
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 28809.65
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-104",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Ananya Iyer",
+          "gold": "Kampung Kraft Enterprise"
+        },
+        "bill_to_email": {
+          "predicted": "ap@firm.co.uk",
+          "gold": "aiyer@firm.co.uk"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-10-20"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 557.01
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 33.42
+        },
+        "total": {
+          "predicted": null,
+          "gold": 590.43
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-106",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 91056.54,
+          "gold": 77170.8
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 13890.74
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-109",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Hui Min Goh",
+          "gold": "Penang Pastry House"
+        },
+        "bill_to_email": {
+          "predicted": "ap@streamyx.my",
+          "gold": "hui_goh@streamyx.my"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-08-07"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 8520.09
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 511.21
+        },
+        "total": {
+          "predicted": null,
+          "gold": 9031.3
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-111",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 330.33,
+          "gold": 191809.6
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 34525.73
+        },
+        "total": {
+          "predicted": 335.33,
+          "gold": 226335.33
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-114",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "James Okafor",
+          "gold": "Sunrise Electricals Pte Ltd"
+        },
+        "bill_to_email": {
+          "predicted": "ap@startup.io",
+          "gold": "james11@startup.io"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-09-25"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 4015.8
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 240.95
+        },
+        "total": {
+          "predicted": null,
+          "gold": 4256.75
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-inv-116",
+      "template": "inv_india",
+      "status": "valid",
+      "wrong": {
+        "subtotal": {
+          "predicted": 419.11,
+          "gold": 120698.4
+        },
+        "tax": {
+          "predicted": 5.0,
+          "gold": 21725.71
+        },
+        "total": {
+          "predicted": 424.11,
+          "gold": 142424.11
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-inv-119",
+      "template": "inv_forwarded",
+      "status": "needs_review",
+      "wrong": {
+        "vendor_name": {
+          "predicted": "Hui Min Goh",
+          "gold": "Kampung Kraft Enterprise"
+        },
+        "bill_to_email": {
+          "predicted": "ap@btinternet.com",
+          "gold": "huigoh@btinternet.com"
+        },
+        "invoice_date": {
+          "predicted": null,
+          "gold": "2026-10-02"
+        },
+        "subtotal": {
+          "predicted": null,
+          "gold": 381.72
+        },
+        "tax": {
+          "predicted": null,
+          "gold": 22.9
+        },
+        "total": {
+          "predicted": null,
+          "gold": 404.62
+        }
+      },
+      "errors": [
+        {
+          "field": "invoice_date",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "subtotal",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "tax",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "total",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-001",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-002",
+      "template": "em_signature",
+      "status": "valid",
+      "wrong": {
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-003",
+      "template": "em_ticket",
+      "status": "valid",
+      "wrong": {
+        "customer_name": {
+          "predicted": "Hui Goh",
+          "gold": "Hui Min Goh"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-004",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Zainab Yusuf"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "zyusuf@rediffmail.com"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-005",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-007",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Amira Hassan"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-008",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Ananya Iyer"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-763962"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-009",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Kavitha Raman"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "kavitha_raman@icloud.com"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "high"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-010",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-011",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-991008"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "replacement"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-012",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Thomas Becker"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-013",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Thomas Becker"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-613510"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-014",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Noah Fischer"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "nfischer@streamyx.my"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "delivery"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-015",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "category": {
+          "predicted": "other",
+          "gold": "delivery"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-016",
+      "template": "em_casual",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Noah Fischer"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-216430"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-017",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Zainab Yusuf"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-018",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Zainab Yusuf"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-794827"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-019",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Amira Hassan"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "amira83@icloud.com"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-020",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "requested_action": {
+          "predicted": "information",
+          "gold": "refund"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-021",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-599861"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-024",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Hui Min Goh"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "hui_goh@hotmail.com"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-025",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        },
+        "requested_action": {
+          "predicted": "information",
+          "gold": "replacement"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-026",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-469488"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-027",
+      "template": "em_signature",
+      "status": "valid",
+      "wrong": {
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-028",
+      "template": "em_ticket",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-982537"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-029",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Thomas Becker"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "thomas.becker@icloud.com"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-030",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-031",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-033",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Isabella Rossi"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-523563"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-034",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Noah Fischer"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "noah_fischer@firm.co.uk"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-036",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-540256"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-037",
+      "template": "em_signature",
+      "status": "valid",
+      "wrong": {
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "high"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-038",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Thomas Becker"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-752313"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-039",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Ananya Iyer"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "ananya_iyer@rediffmail.com"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-040",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-041",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "customer_name": {
+          "predicted": "Hui Goh",
+          "gold": "Hui Min Goh"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-042",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Kavitha Raman"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-043",
+      "template": "em_ticket",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-880621"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-044",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Thomas Becker"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "thomasbecker@hotmail.com"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-046",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-203943"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-047",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Wei Jie Ng"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-048",
+      "template": "em_ticket",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-404944"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-049",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Zainab Yusuf"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "zainab_yusuf@icloud.com"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-050",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "requested_action": {
+          "predicted": "information",
+          "gold": "none"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-051",
+      "template": "em_casual",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Sanjay Patel"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-818619"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-052",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "James Okafor"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "high"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-053",
+      "template": "em_ticket",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-197966"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-054",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Hui Min Goh"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "hui44@hotmail.com"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-056",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-456391"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-058",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Ananya Iyer"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-884325"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-059",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Sanjay Patel"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "sanjaypatel@btinternet.com"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-060",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "requested_action": {
+          "predicted": "refund",
+          "gold": "information"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "high"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-061",
+      "template": "em_casual",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Hui Min Goh"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-738359"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-063",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "James Okafor"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-462488"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "replacement"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "high"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-064",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Amira Hassan"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "amira58@btinternet.com"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-066",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-979222"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-067",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Zainab Yusuf"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-068",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "James Okafor"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-156734"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-069",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Hui Min Goh"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "hgoh@firm.co.uk"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-071",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-834699"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-072",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Nurul Huda"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-073",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Kavitha Raman"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-935166"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "high"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-074",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Ananya Iyer"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "ananya.iyer@rediffmail.com"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-075",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        },
+        "requested_action": {
+          "predicted": "refund",
+          "gold": "replacement"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-076",
+      "template": "em_casual",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Wei Jie Ng"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-895512"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-077",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Amira Hassan"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-078",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Kavitha Raman"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-079",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Zainab Yusuf"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "zainab_yusuf@icloud.com"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-081",
+      "template": "em_casual",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Sanjay Patel"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-371536"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-083",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Hui Min Goh"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-241005"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "high"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-084",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Ananya Iyer"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "ananya_iyer@streamyx.my"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-085",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "requested_action": {
+          "predicted": "information",
+          "gold": "none"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-086",
+      "template": "em_casual",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Sanjay Patel"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-087",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Thomas Becker"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-088",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "James Okafor"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-950055"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-089",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Wei Jie Ng"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "wei_ng@icloud.com"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-091",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-706421"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-092",
+      "template": "em_signature",
+      "status": "valid",
+      "wrong": {
+        "customer_name": {
+          "predicted": "Hui Goh",
+          "gold": "Hui Min Goh"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-093",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Amira Hassan"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-094",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Isabella Rossi"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "isabella_rossi@rediffmail.com"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-096",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "customer_name": {
+          "predicted": "Hui Goh",
+          "gold": "Hui Min Goh"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "high"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-097",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Kavitha Raman"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-098",
+      "template": "em_ticket",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-393134"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-099",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Ethan Brooks"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "ethan_brooks@icloud.com"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-100",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        },
+        "requested_action": {
+          "predicted": "information",
+          "gold": "replacement"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-103",
+      "template": "em_ticket",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-484262"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-104",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Zainab Yusuf"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "zainab_yusuf@hotmail.com"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "replacement"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-105",
+      "template": "em_reply_thread",
+      "status": "valid",
+      "wrong": {
+        "requested_action": {
+          "predicted": "refund",
+          "gold": "information"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-106",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "customer_name": {
+          "predicted": "Hui Goh",
+          "gold": "Hui Min Goh"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-459834"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "billing"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-107",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Ananya Iyer"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "information"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-108",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Hui Min Goh"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-304042"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "delivery"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-109",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Amira Hassan"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "amirahassan@streamyx.my"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-111",
+      "template": "em_casual",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-238105"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-112",
+      "template": "em_signature",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Amira Hassan"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-113",
+      "template": "em_ticket",
+      "status": "valid",
+      "wrong": {
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-115533"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "holdout-em-114",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "James Okafor"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "james.okafor@hotmail.com"
+        },
+        "category": {
+          "predicted": "other",
+          "gold": "damaged"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "replacement"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-116",
+      "template": "em_casual",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "James Okafor"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-375579"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "high"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-118",
+      "template": "em_ticket",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Ethan Brooks"
+        },
+        "order_id": {
+          "predicted": null,
+          "gold": "ORD-835418"
+        },
+        "requested_action": {
+          "predicted": "none",
+          "gold": "refund"
+        },
+        "urgency": {
+          "predicted": "normal",
+          "gold": "low"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    },
+    {
+      "id": "holdout-em-119",
+      "template": "em_whatsapp",
+      "status": "needs_review",
+      "wrong": {
+        "customer_name": {
+          "predicted": null,
+          "gold": "Noah Fischer"
+        },
+        "customer_email": {
+          "predicted": null,
+          "gold": "nfischer@startup.io"
+        }
+      },
+      "errors": [
+        {
+          "field": "customer_name",
+          "code": "missing",
+          "message": "required field is missing"
+        },
+        {
+          "field": "customer_email",
+          "code": "missing",
+          "message": "required field is missing"
+        }
+      ]
+    }
+  ],
+  "recorded_at": "2026-12-11 06:30 UTC"
+}
